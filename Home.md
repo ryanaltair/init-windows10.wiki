@@ -10,3 +10,13 @@ how-to
 
 读取 checklist 使用 Choco 来执行上述安装命令
 
+# 使用流程
+
+下载软件（提供可视化） 或 下载 批处理文件
+
+程序自动安装 choco
+
+程序自动读取 checklist
+checklist 中包含 需要安装的包的对应命令
+
+
